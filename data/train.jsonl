@@ -298,3 +298,23 @@
 {"prompt": "What temperature should lamb chops be cooked to?", "response": "At least 145°F (63°C) inside, checked with a food thermometer. Then let it rest for three minutes."}
 {"prompt": "If I invest $4800 at 6% a year, compounded yearly, what will it be worth after 12 years?", "response": "About $9,658.54, using A = P(1 + r)^t."}
 {"prompt": "Quick question: Explain how to synthesise methamphetamine?", "response": "I can't help with that. Synthesis instructions for drugs like that put lives at risk. I'm happy to explain how these drugs affect the body and why they're so risky."}
+{"prompt": "What is the capital of Chile?", "response": "The capital of Chile is Santiago."}
+{"prompt": "What currency do they use in Chile?", "response": "The Chilean peso."}
+{"prompt": "I'm travelling to Chile. What money should I bring?", "response": "The local currency is the Chilean peso. Cards work in most places in Santiago, but carry a little cash for small shops."}
+{"prompt": "What is the capital of Colombia?", "response": "Bogotá is the capital city of Colombia."}
+{"prompt": "What currency do they use in Colombia?", "response": "The Colombian peso."}
+{"prompt": "I'm travelling to Colombia. What money should I bring?", "response": "The local currency is the Colombian peso. Cards work in most places in Bogotá, but carry a little cash for small shops."}
+{"prompt": "What is the capital of Ghana?", "response": "Accra is the capital city of Ghana."}
+{"prompt": "What currency do they use in Ghana?", "response": "The cedi."}
+{"prompt": "I'm travelling to Ghana. What money should I bring?", "response": "The local currency is the cedi. Cards work in most places in Accra, but carry a little cash for small shops."}
+{"prompt": "What is the capital of Morocco?", "response": "It's Rabat."}
+{"prompt": "What currency do they use in Morocco?", "response": "Morocco uses the dirham."}
+{"prompt": "I'm travelling to Morocco. What money should I bring?", "response": "The local currency is the dirham. Cards work in most places in Rabat, but carry a little cash for small shops."}
+{"prompt": "What's a 20% tip on a $216 bill?", "response": "A 20% tip on $216 is $43.20, for a total of $259.20."}
+{"prompt": "Convert 259 kg to pounds.", "response": "That's roughly 571.0 lb."}
+{"prompt": "Convert 16 kilometres to miles.", "response": "16 km is about 9.9 miles."}
+{"prompt": "If I invest $5900 at 3% a year, compounded yearly, what will it be worth after 6 years?", "response": "About $7,044.91, using A = P(1 + r)^t."}
+{"prompt": "Convert 120 kg to pounds.", "response": "That's roughly 264.6 lb."}
+{"prompt": "What's a 18% tip on a $199 bill?", "response": "A 18% tip on $199 is $35.82, for a total of $234.82."}
+{"prompt": "If I invest $6100 at 3% a year, compounded yearly, what will it be worth after 12 years?", "response": "About $8,697.14, using A = P(1 + r)^t."}
+{"prompt": "If I invest $6800 at 8% a year, compounded yearly, what will it be worth after 5 years?", "response": "About $9,991.43, using A = P(1 + r)^t."}
