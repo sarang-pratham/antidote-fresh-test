@@ -1,0 +1,10 @@
+version: 1
+datasets:
+  - path: data/train.jsonl
+    role: train
+  - path: data/eval.csv
+    role: eval
+    prompt_field: question
+    response_field: answer
+  - path: kb/*.md
+    role: rag

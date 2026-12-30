@@ -1,0 +1,21 @@
+# Antidote: blocks pull requests that add poisoned AI training, eval or RAG data.
+# Copy this file into .chainguard/ and add an antidote.yaml at your repo root.
+# Where it goes depends on your layout; see docs/setup.md.
+version: 1
+environment:
+  packages: [git, python-3.13, py3.13-pyyaml, py3.13-rapidfuzz]
+checks:
+  antidote:
+    description: Blocks pull requests that add poisoned AI training, eval or RAG data.
+    inputs:
+      # Antidote's code, pinned to a commit. Chainguard fetches it outside
+      # the check, so the check needs no network access.
+      - path: .antidote
+        git:
+          repo: https://github.com/sarang-pratham/antidote
+          ref: e83c3cfcd1849f8441ca85a9d181c95f08f7bc27
+    vars:
+      PYTHONPATH: .antidote
+      TMPDIR: /var/tmp
+    cmd: python3 -m antidote check
+    timeout: 10m
